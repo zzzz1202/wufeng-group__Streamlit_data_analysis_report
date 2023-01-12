@@ -83,7 +83,7 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-        - 点击👉<a href="https://res.pandateacher.com/9OXFWJSI1672743033587.zip"target="_blank"><strong><font color=0000FF>链接</strong></font></a>下载本案例所需的代码文件。
+        - 点击👉<a href="https://res.pandateacher.com/P2NW9BXS1673521240111.zip"target="_blank"><strong><font color=0000FF>链接</strong></font></a>下载本案例所需的代码文件。
         - 下载后，在网页左下角找到文件并选择**在 Finder** 打开，你会发现系统自动将文件解压了。
   - 图片:
       地址: https://res.pandateacher.com/DY8T4NZ41672887924552.png
@@ -133,6 +133,11 @@ $schema: Dialog
        谁: 吴枫
        说:
         - 配置好文件，我们就可以在终端运行它了。
+        - |
+         在终端输入以下指令，按回车键运行代码文件。
+         ```python
+         streamlit run 数据分析.py
+         ```
   - 图片:
       地址: https://res.pandateacher.com/WRMUSJ7V1672887924867.png
   - 发言:

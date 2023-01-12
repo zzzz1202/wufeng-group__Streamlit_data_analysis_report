@@ -1,7 +1,7 @@
 {
-  "name": "Streamlit data analysis report",
-  "description": "使用 Streamlit 一键分享数据分析报告",
-  "version": "0.0.1",
+  "name": "一键分享数据分析报告",
+  "description": "一键制作好看的数据可视化仪表板，超级简单又实用！",
+  "version": "0.0.2",
   "main": "main",
   "input": "src",
   "output": "out",
@@ -11,5 +11,6 @@
   "system": {
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
-  }
+  },
+  "cover": "https://static.cleword.cn/uploads/5895f0c1/nHygU7_yPSq8SX-WOyA5c.webp.png"
 }
