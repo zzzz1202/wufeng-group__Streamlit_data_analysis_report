@@ -21,7 +21,7 @@ $schema: Dialog
  
 
   - 云桌面上传:
-      云桌面id: dt-lMXiTwLf 
+      云桌面id: dt-BufGpr5d
       文件名: 代码运行文件
       链接: https://res.pandateacher.com/9OXFWJSI1672743033587.zip
   - 发言:
@@ -123,6 +123,11 @@ $schema: Dialog
        谁: 吴枫
        说:
         - 配置好文件，我们就可以在终端运行它了。
+        - |
+         在终端输入以下指令，按回车键运行代码文件。
+         ```python
+         streamlit run 数据分析报告.py
+         ```
   - 图片:
       地址: https://res.pandateacher.com/KNCP23RG1672816474534.png
   - 发言:

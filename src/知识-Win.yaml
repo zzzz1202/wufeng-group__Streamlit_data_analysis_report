@@ -150,7 +150,7 @@ $schema: Dialog
         - |
          在终端输入以下指令，按回车键运行代码文件。
          ```python
-         streamlit run 数据分析.py
+         streamlit run 数据分析报告.py
          ```
   - 图片:
       地址: https://res.pandateacher.com/KNCP23RG1672816474534.png
@@ -186,7 +186,7 @@ $schema: Dialog
        说:
         - 为方便理解，我先给你画张流程图。
   - 图片:
-      地址: https://res.pandateacher.com/HSC5GVTF1672822183516.png
+      地址: https://res.pandateacher.com/EEJ3TUP91678431323022.png
   - 发言:
        谁: 吴枫
        说:
